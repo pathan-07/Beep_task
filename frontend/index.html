@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#18354b">
+    <meta name="description" content="A clear, practical feed of jobs for early-career candidates across India.">
+    <title>First Shift — jobs for your first chapter</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="First Shift home">
+        <span class="brand-mark" aria-hidden="true">F</span>
+        <span>First Shift</span>
+      </a>
+      <span class="topbar-note">A better place to begin</span>
+    </header>
+
+    <main>
+      <section class="intro" aria-labelledby="page-title">
+        <div class="intro-copy">
+          <p class="intro-kicker">Your next chapter starts here</p>
+          <h1 id="page-title">Find a first job<br>that feels like <em>you.</em></h1>
+          <p class="intro-description">Real openings for early-career people, gathered in one place. Start with a city, or search for the work you want to do.</p>
+        </div>
+        <div class="orbit-art" aria-hidden="true">
+          <span class="orbit orbit-one"></span>
+          <span class="orbit orbit-two"></span>
+          <span class="orbit-core">1st</span>
+          <span class="orbit-caption">your move</span>
+        </div>
+      </section>
+
+      <section class="feed" aria-label="Fresher job listings">
+        <form class="filters" role="search" onsubmit="return false">
+          <label class="search-control">
+            <span>Role or keyword</span>
+            <span class="input-wrap">
+              <span class="search-icon" aria-hidden="true"></span>
+              <input id="role-search" type="search" placeholder="Try “analyst” or “design”" autocomplete="off">
+            </span>
+          </label>
+          <label class="city-control" for="city-filter">
+            <span>Where</span>
+            <select id="city-filter">
+              <option value="">All cities</option>
+            </select>
+          </label>
+        </form>
+
+        <div class="results-heading">
+          <h2>Open doors</h2>
+          <p id="result-count" aria-live="polite">Loading roles…</p>
+        </div>
+        <p id="feed-status" class="feed-status" role="status" hidden></p>
+        <div id="job-list" class="job-list" aria-live="polite">
+          <div class="loading-row"><span class="loading-dot"></span> Finding your next step</div>
+        </div>
+        <div id="empty-state" class="empty-state" hidden>
+          <span class="empty-mark" aria-hidden="true">↗</span>
+          <h3>No roles found this time</h3>
+          <p>Try a different keyword or switch to all cities.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>Made for the beginning of something good.</span>
+      <span>First Shift / India</span>
+    </footer>
+  </body>
+</html>

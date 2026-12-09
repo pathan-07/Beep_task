@@ -2,6 +2,10 @@
 
 A mobile-first fresher job feed for 325 fictional listings. The Python package in `jobfeed/` normalizes cities, identifies entry-level roles, removes duplicates, and searches the data newest first.
 
+## Live demo
+
+[https://beeptask-eight.vercel.app/](https://beeptask-eight.vercel.app/)
+
 ## Run locally
 
 ```powershell
